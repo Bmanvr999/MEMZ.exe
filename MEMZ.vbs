@@ -1,0 +1,3 @@
+Do
+msgbox "MEMZ MEMZ MEMZ MEMZ MEMZ MEMZ MEMZ"
+Loop
